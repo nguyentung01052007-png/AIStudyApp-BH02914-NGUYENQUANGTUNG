@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">AI Study Mentor</string>
+    <string name="brand_cognita">AI Study</string>
+    <string name="brand_ai">Mentor</string>
+    <string name="badge_ai_version">AI V3.4</string>
+    <string name="welcome_headline">Welcome Back! 👋</string>
+    <string name="welcome_subtitle">Log in to continue your personalized learning path and unlock step-by-step AI solutions.</string>
+    <string name="streak_text">12-Day Study Streak Waiting for You!</string>
+    <string name="label_email_or_username">Email or Username</string>
+    <string name="hint_email">student@brightpath.edu</string>
+    <string name="label_password">Password</string>
+    <string name="hint_password">Enter at least 6 characters</string>
+    <string name="remember_me">Remember me</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="btn_login_text">Log In Now</string>
+    <string name="assistant_title">Math, Physics &amp; CS AI Tutor</string>
+    <string name="assistant_desc">Scan or type your question for instant worked solutions&#8230;</string>
+    <string name="security_notice">Your study data &amp; questions are protected with 256-bit SSL encryption</string>
+    <string name="no_account_prompt">Don\'t have an account?</string>
+    <string name="register_free">Register for free</string>
+    <string name="cd_logo">AI Study Mentor Logo</string>
+    <string name="cd_email_icon">Email Icon</string>
+    <string name="cd_lock_icon">Lock Icon</string>
+    <string name="cd_toggle_password">Toggle Password Visibility</string>
+    <string name="cd_arrow">Arrow Icon</string>
+    <string name="cd_scanner_icon">Scanner Icon</string>
+    <string name="cd_security_icon">Security Icon</string>
+
+    <!-- Register Activity Strings -->
+    <string name="step_register_title">STEP 1/3 • CREATE ACCOUNT</string>
+    <string name="student_count_badge">Join 120,000+ top students</string>
+    <string name="register_headline_full">Start Your AI Learning Journey 🚀</string>
+    <string name="register_subtitle">Get instant worked solutions and master every subject with 24/7 AI tutoring.</string>
+    <string name="label_fullname">FULL STUDENT NAME</string>
+    <string name="hint_fullname">E.g., Alex Johnson</string>
+    <string name="label_student_email">STUDENT / SCHOOL EMAIL</string>
+    <string name="hint_student_email">alex@brightpath.edu</string>
+    <string name="label_safe_password">SECURE PASSWORD</string>
+    <string name="hint_safe_password">At least 8 characters</string>
+    <string name="pwd_strength_label">Password Strength:</string>
+    <string name="pwd_strength_weak">Weak</string>
+    <string name="pwd_strength_medium">Medium</string>
+    <string name="pwd_strength_strong">Strong ✨</string>
+    <string name="pwd_crit_length">≥ 8 characters</string>
+    <string name="pwd_crit_number">Contains number (0-9)</string>
+    <string name="pwd_crit_special">Special character (!@#)</string>
+    <string name="label_confirm_password">CONFIRM PASSWORD</string>
+    <string name="hint_confirm_password">Re-enter your password</string>
+    <string name="terms_text_full">I agree to the Terms of Service and Privacy Policy of AI Study Mentor.</string>
+    <string name="btn_create_account">Create Account &amp; Set Up Profile</string>
+    <string name="community_text">Join thousands of students nationwide</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="login_now">Log in now</string>
+    <string name="cd_back">Back Button</string>
+    <string name="cd_school">School Icon</string>
+</resources>
